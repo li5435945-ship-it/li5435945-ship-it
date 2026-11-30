@@ -17,10 +17,6 @@
 ### 🤝 Open Source Contributions
 
 - **Merged** in [`yifanfeng97/Hyper-Extract`](https://github.com/yifanfeng97/Hyper-Extract): [#28](https://github.com/yifanfeng97/Hyper-Extract/pull/28), [#29](https://github.com/yifanfeng97/Hyper-Extract/pull/29), [#30](https://github.com/yifanfeng97/Hyper-Extract/pull/30)
-- **Active PRs**:
-  - [`LibreChat-AI/rag-api#293`](https://github.com/LibreChat-AI/rag-api/pull/293) — Improve CSV encoding detection for non-UTF-8 files
-  - [`anthropics/skills#1250`](https://github.com/anthropics/skills/pull/1250) — Add `cnki-search` skill
-
 ---
 
 ### 🛠️ Tech Stack
